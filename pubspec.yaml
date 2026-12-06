@@ -34,3 +34,21 @@ platforms:
   macos:
   web:
   windows:
+
+screenshots:
+  - description: Week view in light mode with overlapping events.
+    path: doc/images/week_light.png
+  - description: Week view in dark mode.
+    path: doc/images/week_dark.png
+  - description: Month view in light mode.
+    path: doc/images/month_light.png
+  - description: Month view in dark mode.
+    path: doc/images/month_dark.png
+  - description: Day view in light mode.
+    path: doc/images/day_light.png
+  - description: Day view in dark mode.
+    path: doc/images/day_dark.png
+  - description: Three-day view in light mode.
+    path: doc/images/three_day_light.png
+  - description: Three-day view in dark mode.
+    path: doc/images/three_day_dark.png

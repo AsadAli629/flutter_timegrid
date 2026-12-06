@@ -39,7 +39,12 @@ import 'package:flutter_timegrid/flutter_timegrid.dart';
 
 ## Screenshots
 
-*Screenshots to be added — real captures from the `example/` app will be placed in `doc/images/` before release.*
+| Light Mode | Dark Mode |
+| --- | --- |
+| ![Day view in light mode](doc/images/day_light.png)<br>Day view with an all-day banner, overlapping timed events, and selection resize handles. | ![Day view in dark mode](doc/images/day_dark.png)<br>Day view in dark mode with matching Material 3 surface styling. |
+| ![Three-day view in light mode](doc/images/three_day_light.png)<br>Three-day view showing multi-day all-day events and side-by-side overlaps. | ![Three-day view in dark mode](doc/images/three_day_dark.png)<br>Three-day view in dark mode across Sunday through Tuesday. |
+| ![Week view in light mode](doc/images/week_light.png)<br>Week view with seven day columns, all-day spans, and overlapping events. | ![Week view in dark mode](doc/images/week_dark.png)<br>Week view in dark mode with automatic luminance-based event text contrast. |
+| ![Month view in light mode](doc/images/month_light.png)<br>Month view displaying full-month week rows and compact event chips. | ![Month view in dark mode](doc/images/month_dark.png)<br>Month view in dark mode with highlighted selected day. |
 
 ## Usage
 
