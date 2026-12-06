@@ -1,0 +1,5 @@
+docs/
+doc/api/
+build/
+example/build/
+test/goldens/

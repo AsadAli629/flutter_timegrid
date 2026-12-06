@@ -1,0 +1,36 @@
+name: flutter_timegrid
+description: Flutter calendar and scheduler with day, 3-day, week and month views, drag-and-drop rescheduling, event resizing, overlapping-event layout, and theming.
+version: 0.1.0
+repository: https://github.com/AsadAli629/flutter_timegrid
+homepage: https://github.com/AsadAli629/flutter_timegrid
+issue_tracker: https://github.com/AsadAli629/flutter_timegrid/issues
+
+topics:
+  - calendar
+  - scheduler
+  - timeline
+  - week-view
+  - drag-and-drop
+
+environment:
+  sdk: ^3.13.0
+  flutter: ">=3.47.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  intl: ">=0.19.0 <0.21.0"
+  material_ui: ^1.12.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ">=5.0.0 <7.0.0"
+
+platforms:
+  android:
+  ios:
+  linux:
+  macos:
+  web:
+  windows:

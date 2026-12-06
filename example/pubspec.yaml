@@ -1,0 +1,23 @@
+name: flutter_timegrid_example
+description: Minimal example app for flutter_timegrid.
+publish_to: none
+
+environment:
+  sdk: ^3.13.0
+  flutter: ">=3.47.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_timegrid:
+    path: ../
+  intl: ">=0.19.0 <0.21.0"
+  material_ui: ^1.12.0
+
+dev_dependencies:
+  flutter_lints: ">=5.0.0 <7.0.0"
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true

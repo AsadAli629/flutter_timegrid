@@ -1,0 +1,43 @@
+name: Flutter CI
+
+permissions:
+  contents: read
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - channel: stable
+            version: ''
+          - channel: stable
+            version: '3.47.0'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: ${{ matrix.channel }}
+          flutter-version: ${{ matrix.version }}
+          cache: true
+      - run: flutter pub get
+      - run: dart format --output=none --set-exit-if-changed .
+      - run: flutter analyze
+      - run: flutter test --exclude-tags golden
+      - name: Run DST tests in America/New_York
+        env:
+          TZ: America/New_York
+        run: flutter test --tags dst
+      - name: Analyze example app
+        if: hashFiles('example/pubspec.yaml') != ''
+        working-directory: example
+        run: |
+          flutter pub get
+          flutter analyze
