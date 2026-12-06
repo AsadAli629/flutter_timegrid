@@ -26,8 +26,6 @@
 
 ## Installation
 
-*(Version `^0.1.0` below is shown as an example until published to pub.dev.)*
-
 ```yaml
 dependencies:
   flutter_timegrid: ^0.1.0
